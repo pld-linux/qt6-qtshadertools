@@ -117,7 +117,7 @@ Summary:	The Qt6 ShaderTools library command line tools
 Summary(pl.UTF-8):	Narzędzia linii poleceń do biblioteki Qt6 ShaderTools
 Name:		qt6-qtshadertools
 Version:	6.12.1
-Release:	1
+Release:	0.1
 License:	LGPL v3 or GPL v2 or GPL v3 or commercial
 Group:		X11/Libraries
 Source0:	https://download.qt.io/official_releases/qt/6.12/%{version}/submodules/qtshadertools-everywhere-src-%{version}.tar.xz
